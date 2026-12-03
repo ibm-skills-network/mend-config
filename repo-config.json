@@ -17,7 +17,8 @@
     "extends": [
       "config:recommended",
       ":disableMajorUpdates",
-      "docker:disable"
+      "docker:disable",
+      "security:minimumReleaseAgePypi"
     ],
     "transitiveRemediation": true,
     "lockFileMaintenance": {
