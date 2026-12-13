@@ -30,10 +30,7 @@
     "enableScan": true,
     "scanPullRequests": true,
     "incrementalScan": true,
-    "baseBranches": [
-      "main",
-      "master"
-    ],
+    "baseBranches": [],
     "snippetSize": 20
   },
   "checkRunSettingsSAST": {
